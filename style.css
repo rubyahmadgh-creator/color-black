@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  font-family: "Arial", sans-serif;
+  background: #fff;
+  text-align: center;
+}
+
+.screen {
+  display: none;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.screen.active {
+  display: flex;
+}
+
+.title {
+  font-size: 48px;
+  color: #ff6f61; /* لون طفولي منعش */
+  margin-bottom: 40px;
+}
+
+button {
+  font-size: 32px;
+  padding: 20px 60px;
+  border: none;
+  border-radius: 25px;
+  background: #ffcc00;
+  color: #000;
+  cursor: pointer;
+}
+
+#game {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.video-medium {
+  width: 25%;
+  margin: 20px auto;
+}
+
+.video-small-right {
+  width: 15%;
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+}
+
+.video-small-left {
+  width: 15%;
+  position: absolute;
+  left: 20px;
+  bottom: 20px;
+}
+
+/* الفيديو الأول والأخير في منتصف الشاشة وحجم أصغر */
+.video-center-small {
+  width: 20%;
+  margin: 20px auto;
+  display: block;
+}
+
+.main-image {
+  width: 20%;
+  margin-top: 50px;
+}
+
+.choice-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 50px;
+}
+
+.choice {
+  width: 20%;
+  cursor: pointer;
+}
+
+.shake {
+  animation: shake 0.4s;
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-10px); }
+  50% { transform: translateX(10px); }
+  75% { transform: translateX(-10px); }
+  100% { transform: translateX(0); }
+}
